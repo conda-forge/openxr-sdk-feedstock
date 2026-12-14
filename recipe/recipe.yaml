@@ -5,7 +5,7 @@ context:
   version: "1.1.65"
 
 package:
-  name: ${{ name }}
+  name: openxr-sdk
   version: ${{ version }}
 
 source:
@@ -13,8 +13,7 @@ source:
   sha256: 27aa797baf680c5f836b6138e78e59e2f72d6becfef6d4587ed9a57756d6d3b3
 
 build:
-  number: 0
-  skip: osx
+  number: 1
 
 requirements:
   build:
@@ -58,3 +57,4 @@ about:
 extra:
   recipe-maintainers:
     - traversaro
+    - JarrettSJohnson
