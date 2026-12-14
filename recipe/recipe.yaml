@@ -23,7 +23,7 @@ requirements:
     - if: not win
       then: make
     - cmake
-    - pkg-config
+    - pkgconf
   host:
     - jsoncpp
     - if: linux
