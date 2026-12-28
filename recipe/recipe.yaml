@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: openxr-sdk
-  version: "1.1.65"
+  version: "1.1.67"
 
 package:
   name: openxr-sdk
@@ -10,10 +10,10 @@ package:
 
 source:
   url: https://github.com/KhronosGroup/OpenXR-SDK/archive/release-${{ version }}.tar.gz
-  sha256: 27aa797baf680c5f836b6138e78e59e2f72d6becfef6d4587ed9a57756d6d3b3
+  sha256: 5c12aa576ca484eea11cc2b3b7b76f33d6e61289e31e933ba674ace882ee4534
 
 build:
-  number: 1
+  number: 0
 
 requirements:
   build:
